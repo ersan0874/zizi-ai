@@ -46,6 +46,19 @@
 
 اگر می‌خواهید از زیزی استفاده کنید، به سایتش بروید: [zizi-ai.ir](https://zizi-ai.ir)
 
+## منابع و لینک‌ها
+
+موتور پیش‌فرض زیزی برای شنیدن گفتار فارسی، مدل TinyASR تلگرام است و موتور پشتیبان، نسخهٔ فارسی Whisper است:
+
+- [TinyASR در گیت‌هاب](https://github.com/dkaraush/tinyasr)
+- [صفحهٔ مدل TinyASR (TelegramMessenger) در Hugging Face](https://huggingface.co/TelegramMessenger/TinyASR)
+- [دموی زندهٔ TinyASR](https://dkaraush.github.io/tinyasr/web/)
+- [بنچمارک TinyASR](https://dkaraush.github.io/tinyasr/benchmark.html)
+- [موتور پشتیبان: Whisper فارسی](https://huggingface.co/MohammadBeigi/faster-whisper-large-v3-turbo-persian-int8)
+- [سایت زیزی](https://zizi-ai.ir)
+- [آپدیت‌های زیزی](https://zizi-ai.ir/updates)
+- [گیت‌هاب زیزی](https://github.com/ersan0874/zizi-ai)
+
 </div>
 
 ---
